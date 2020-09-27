@@ -1,6 +1,6 @@
 # Welcome to our pure data external!
 
-This external was developed during the course "Real Time Audio in C" at Berlin Institute of Technology.
+This external was developed during the course "Real Time Audio Programming in C" at Berlin Institute of Technology.
 
 The project contains the distortion external, an example patch with a filter bank and a doxygen documentation if you want to understand our code.
 

@@ -37,3 +37,8 @@ You will have the following inputs:
 14. Square Law (SQR)
 15. Absolute Square Root (ASQRT)
 
+
+Kind regards,
+Lynn, Felix & Stephan
+
+PS: Thanks to our lecturer Markus Hädrich and Thomas Resch

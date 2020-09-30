@@ -14,6 +14,9 @@ You will have the following inputs:
 1. Distortion Algorithm, Value: 0-16, use it to change the algorithm
 2. Dry/Wet, Value: 0-1, use it to change the mix between original signal and distorted signal
 3. Saturation, Value: 1-10, use it to change the amount of distortion applied to the algorithm (only for algo 2,4,5,6)
+4. Frequency, Value 10 - 22 kHz, use it to change the frequency of the bandpass filter
+5. Quality, Value 0.1 - 16, use it to change the Q of the bandpass filter
+6. Gain, Value 0 - 30, use it to change the gain of the bandpass filter
 
 ## The Distortion Algorithms:
 
